@@ -17,7 +17,7 @@ Welcome to my portfolio of featured work — a mix of builds, active automation,
   </p>
   <p><strong>Tech:</strong> Elastic Load Balancing, TLS, CloudFront, CloudFormation</p>
   <ul>
-    <li>Found the public listener still offering an outdated TLS policy, while visitors already negotiated TLS 1.2 at the CDN.</li>
+    <li>Found the public listener still offering an outdated TLS policy while visitors already negotiated TLS 1.2 at the CDN.</li>
     <li>Changed only the listener security policy in an isolated environment. Routing rules, the certificate, and the default response stayed as they were.</li>
     <li>Confirmed the public site loaded, a login reached the application, and a direct request to the load balancer still completed TLS.</li>
     <li>Added the policy to the infrastructure template so a later update does not recreate the listener on the old default.</li>
