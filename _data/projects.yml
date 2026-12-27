@@ -127,7 +127,7 @@
 - title: "Unreal Tournament 99 Server"
   category: "Game server lab"
   featured: false
-  summary: "Brought a 1999 arena shooter back into the fight with a public Unreal Tournament server, open to players online and running on modern Linux in a lightweight Proxmox container."
+  summary: "Engineered a public dedicated server for Unreal Tournament 99, pairing the classic 1999 arena shooter with a modern 64-bit Linux stack in a lightweight Proxmox container."
   tech:
     - "Unreal Tournament 99"
     - "OldUnreal"
