@@ -1,0 +1,82 @@
+# Skill groups on the About page.
+
+- name: "Scripting & Automation"
+  list:
+    - "Bash"
+    - "Python"
+    - "PowerShell"
+    - "GitHub Actions & CI/CD"
+    - "REST API integrations"
+
+- name: "Infrastructure & Configuration Management"
+  list:
+    - "SaltStack"
+    - "Puppet"
+    - "Git / GitHub"
+    - "LVM"
+    - "SCCM"
+    - "Group Policy"
+
+- name: "Linux & OS"
+  list:
+    - "RHEL / OEL / CentOS"
+    - "Debian / Ubuntu"
+    - "Windows Server"
+    - "LXC / Proxmox VE"
+
+- name: "Networking & DNS"
+  list:
+    - "Internal & External DNS"
+    - "DHCP"
+    - "IPAM"
+    - "LAN / WAN"
+    - "nmap"
+    - "Cisco AnyConnect"
+    - "MikroTik"
+    - "WatchGuard"
+
+- name: "Security & PKI"
+  list:
+    - "OpenSSL"
+    - "PKI Administration"
+    - "SSL/TLS Certificate Lifecycle Management"
+    - "SentinelOne"
+    - "Tanium"
+
+- name: "Storage & Data Protection"
+  list:
+    - "NetApp ONTAP / AIQUM / System Manager"
+    - "Pure Storage FlashBlade / AFF"
+    - "Rubrik RSC / CDM / NAS CD"
+    - "NetBackup"
+    - "AWS FSxN"
+    - "AWS S3 / Glacier"
+
+- name: "Cloud"
+  list:
+    - "AWS (EC2, RDS, S3, FSxN, DataSync, Glacier)"
+    - "GCP"
+    - "Azure"
+    - "NetApp BlueXP"
+    - "Rubrik RSC"
+
+- name: "Monitoring & Observability"
+  list:
+    - "Nagios"
+    - "Icinga2"
+    - "Lumics"
+    - "Cacti"
+
+- name: "Containers & Virtualization"
+  list:
+    - "LXC"
+    - "Docker"
+    - "Podman"
+    - "Proxmox VE (KVM)"
+    - "VMware vSphere / ESXi"
+
+- name: "ITSM & Collaboration"
+  list:
+    - "ServiceNow (Knowledge Manager)"
+    - "Jira / Confluence / JSM"
+    - "Request Tracker (RT)"

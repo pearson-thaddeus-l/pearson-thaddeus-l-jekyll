@@ -1,40 +1,123 @@
-- name: Proxmox VM Auto-Builder
-  status: Active
-  tech: [Bash, Ansible, Proxmox API]
-  summary: Automates VM provisioning on a Proxmox cluster using YAML-driven playbooks.
-  highlights:
-    - Creates, networks, and configures VMs automatically
-    - Integrates with Proxmox API for orchestration
-    - Logs tasks and results locally for review
-  next: Add Flask-based dashboard and SSH key deployment
-  repo: https://github.com/pearson-thaddeus-l/proxmox-auto-builder
+# Projects shown on the site, in display order.
+# featured: true also shows the project on the homepage.
 
-- name: Rex Digital Library
-  status: Active
-  tech: [macOS, NFS, Bash]
-  summary: Cross-platform automount library that mounts a shared NAS via vifs and auto_master.
-  highlights:
-    - macOS automount integration for Linux storage
-    - Secure NFS permissions and automount control
-  next: Add GUI toggle for mounts and status
-  repo: https://github.com/pearson-thaddeus-l/rex-digital-library
+- title: "AWS Encryption in Transit"
+  category: "Cloud security"
+  featured: false
+  summary: "Worked on strengthening encryption for web traffic on AWS, with changes tested in isolation and managed as code."
+  tech:
+    - "AWS"
+    - "Elastic Load Balancing"
+    - "TLS"
+    - "CloudFormation"
+  details:
+    - "Updated load balancer security settings to follow current TLS best practices."
+    - "Tested changes in an isolated environment and verified the application still worked."
+    - "Captured the configuration as infrastructure as code so it stays consistent."
 
-- name: pearson-thaddeus-l.github.io
-  status: Completed
-  tech: [Jekyll, HTML, CSS, GitHub Actions]
-  summary: Personal IT engineering portfolio with a neon aesthetic and CI/CD GitHub Pages deployment.
-  highlights:
-    - Fully custom theme
-    - Automatic build and deployment via GitHub Actions
-    - Neon glow styling with animated borders
-  next: Add dynamic “Projects” content from YAML (done!)
+- title: "AWS Database Encryption at Rest"
+  category: "Cloud security"
+  featured: true
+  summary: "Worked on adding encryption at rest to managed MySQL databases on AWS, with a focus on availability and safe rollback."
+  tech:
+    - "AWS"
+    - "Amazon RDS"
+    - "MySQL"
+    - "AWS KMS"
+    - "CloudFormation"
+  details:
+    - "Planned and tested database encryption using managed keys."
+    - "Carried out database cutovers in a test environment with a rollback path in place."
+    - "Verified applications worked normally after each change."
 
-- name: IoT Water Pump Automation
-  status: Planned
-  tech: [ESP32, Python, MQTT, Node-RED]
-  summary: IoT experiment to control a water pump remotely using cron jobs and API calls.
-  highlights:
-    - ESP32-controlled relay and Wi-Fi integration
-    - REST API for manual and automated control
-  next: Build dashboard and mobile status view
+- title: "Datacenter Storage Migrations"
+  category: "Enterprise storage"
+  featured: true
+  summary: "Migrated production storage between datacenter sites over more than 13 months, covering NetApp clusters, volumes, and NFS and CIFS shares."
+  tech:
+    - "NetApp ONTAP"
+    - "SAN"
+    - "NFS"
+    - "CIFS"
+    - "rsync"
+    - "AWS"
+    - "SaltStack"
+  details:
+    - "Planned and executed production cutovers between sites."
+    - "Seeded data ahead of time to help automate each cutover."
+    - "Used rsync and AWS to reduce the amount of data that had to move between sites."
 
+- title: "Encrypted Offsite Backup"
+  category: "Data protection"
+  featured: false
+  summary: "Built an offsite backup solution that encrypts NAS data before it leaves the local network and stores it in the cloud."
+  tech:
+    - "Backblaze B2"
+    - "Synology NAS"
+    - "Hyper Backup"
+    - "Client-side encryption"
+  details:
+    - "Configured client-side encryption for a full backup to cloud object storage."
+    - "Scheduled nightly incremental backups to keep the offsite copy current."
+    - "Tested restores successfully to confirm the data is recoverable."
+
+- title: "Network Segmentation & Firewall Architecture"
+  category: "Networking lab"
+  featured: true
+  summary: "Designed and built a segmented network with a virtualized firewall, modeled on enterprise networking practices."
+  tech:
+    - "OPNsense"
+    - "Proxmox VE"
+    - "VLANs"
+    - "DHCP"
+    - "Pi-hole"
+    - "Static routing"
+  details:
+    - "Replaced a consumer router with a virtualized OPNsense firewall for core routing and security."
+    - "Set up inter-VLAN routing and firewall rules to control traffic between network segments."
+    - "Added network-wide DNS filtering to block ads and trackers."
+
+- title: "Local DNS Infrastructure"
+  category: "Networking lab"
+  featured: false
+  summary: "Designed and deployed internal DNS to give lab systems reliable name resolution and prepare for a multi-node virtualization cluster."
+  tech:
+    - "DNS"
+    - "BIND9"
+    - "DHCP"
+    - "Synology"
+    - "Proxmox VE"
+  details:
+    - "Compared hosting options and kept DNS independent of the virtualization platform, so it stays available when that platform is down."
+    - "Created a forward zone and DHCP reservations to give infrastructure hosts stable names and addresses."
+    - "Validated name resolution from the virtualization hosts with dig."
+
+- title: "Proxmox Virtualization Platform"
+  category: "Virtualization lab"
+  featured: false
+  summary: "Designed and built a virtualization platform from custom hardware up, providing the foundation for my lab projects."
+  tech:
+    - "Proxmox VE"
+    - "KVM"
+    - "LXC"
+    - "Debian"
+    - "Custom hardware"
+  details:
+    - "Assembled a custom server sized for virtualization workloads."
+    - "Installed and configured Proxmox VE on bare metal, including storage pools and network bridges."
+    - "Provided on-demand virtual machines and containers for infrastructure, development and automation work."
+
+- title: "Portfolio Website"
+  category: "Web & CI/CD"
+  featured: false
+  summary: "Designed and built this neon-themed portfolio as a static site with automated deployment."
+  tech:
+    - "Jekyll"
+    - "GitHub Actions"
+    - "GitHub Pages"
+    - "HTML"
+    - "CSS"
+  details:
+    - "Built a custom responsive theme with a retro 80s look."
+    - "Automated builds and deployment with GitHub Actions."
+    - "Hosted the site on GitHub Pages with a custom domain."

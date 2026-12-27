@@ -1,7 +1,8 @@
-title: "Thaddeus Pearson - IT Engineer"
-description: "IT Linux Engineering Portfolio"
+title: "Thaddeus Pearson"
+tagline: "Linux & Infrastructure Engineer"
+description: "I build and run Linux systems, enterprise storage and AWS infrastructure, with a focus on data protection and automation."
 baseurl: "" # leave empty for user.github.io domain
-url: "https://pearson-thaddeus-l.github.io"
+url: "https://thaddeus.pro"
 theme: minima
 author:
   name: "Thaddeus L. Pearson"

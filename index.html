@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Thaddeus Pearson</h1>
+      <p class="role">{{ site.tagline | escape }}</p>
+      <p class="pitch">{{ site.description | escape }}</p>
+      <div class="actions">
+        <a class="btn primary" href="{{ '/projects/' | relative_url }}">View projects</a>
+        <a class="btn" href="mailto:{{ site.author.email }}">Email me</a>
+      </div>
+      <p class="elsewhere">
+        <a href="https://github.com/pearson-thaddeus-l">GitHub</a>
+        <a href="https://linkedin.com/in/thaddeuspearson">LinkedIn</a>
+      </p>
+    </div>
+    <div class="avatar"><img src="{{ '/assets/images/thaddeus.jpeg' | relative_url }}" width="1024" height="1024" alt="Neon illustration of a penguin with a mohawk working in a server room"></div>
+  </div>
+  <div class="floor" aria-hidden="true"></div>
+</section>
+
+<div class="wrap page">
+  <div class="section-head">
+    <h2>Featured projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">See all {{ site.data.projects | size }} projects</a>
+  </div>
+  {% assign featured = site.data.projects | where: "featured", true %}
+  {% for project in featured %}
+    {% include project-card.html project=project heading="h3" %}
+  {% endfor %}
+</div>

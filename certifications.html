@@ -1,0 +1,16 @@
+---
+layout: default
+title: "Certifications"
+permalink: /certifications/
+---
+<div class="wrap page">
+  <h1 class="page-title">Certifications</h1>
+  <div class="grid">
+    {% for group in site.data.certifications %}
+    <section class="card">
+      <h2 class="card-title issuer">{{ group.issuer | escape }}</h2>
+      <ul class="certs">{% for item in group.list %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </div>
+</div>

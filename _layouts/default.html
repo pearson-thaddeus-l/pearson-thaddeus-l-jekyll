@@ -4,26 +4,23 @@
     {% include head.html %}
   </head>
   <body>
-    <header>
-      <nav>
-        <ul>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="{{ '/' | relative_url }}">Thaddeus Pearson</a>
+        <nav aria-label="Main">
           {% for item in site.navigation %}
-            <li><a href="{{ item.link }}">{{ item.name }}</a></li>
+          <a href="{{ item.link | relative_url }}"{% if page.url == item.link %} aria-current="page"{% endif %}>{{ item.name }}</a>
           {% endfor %}
-        </ul>
-      </nav>
+        </nav>
+      </div>
     </header>
 
-    <main class="content">
-      <div class="neon-border">
-        {{ content }}
-      </div>
+    <main>
+      {{ content }}
     </main>
 
-
     <footer>
-      <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+      <div class="wrap">&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</div>
     </footer>
   </body>
 </html>
-

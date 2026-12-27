@@ -1,0 +1,15 @@
+# Certifications, grouped by issuer.
+
+- issuer: "Microsoft"
+  list:
+    - "Microsoft Certified Solutions Associate"
+    - "Microsoft Certified Professional"
+
+- issuer: "NetApp"
+  list:
+    - "ONTAP Cluster Fundamentals"
+    - "ONTAP NAS Fundamentals"
+
+- issuer: "freeCodeCamp"
+  list:
+    - "Web Development"
