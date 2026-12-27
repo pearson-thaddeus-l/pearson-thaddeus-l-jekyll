@@ -1,20 +1,6 @@
 # Projects shown on the site, in display order.
 # featured: true also shows the project on the homepage.
 
-- title: "AWS Encryption in Transit"
-  category: "Cloud security"
-  featured: false
-  summary: "Worked on strengthening encryption for web traffic on AWS, with changes tested in isolation and managed as code."
-  tech:
-    - "AWS"
-    - "Elastic Load Balancing"
-    - "TLS"
-    - "CloudFormation"
-  details:
-    - "Updated load balancer security settings to follow current TLS best practices."
-    - "Tested changes in an isolated environment and verified the application still worked."
-    - "Captured the configuration as infrastructure as code so it stays consistent."
-
 - title: "AWS Database Encryption at Rest"
   category: "Cloud security"
   featured: true
@@ -47,23 +33,40 @@
     - "Seeded data ahead of time to help automate each cutover."
     - "Used rsync and AWS to reduce the amount of data that had to move between sites."
 
-- title: "Encrypted Offsite Backup"
-  category: "Data protection"
-  featured: false
-  summary: "Built an offsite backup solution that encrypts NAS data before it leaves the local network and stores it in the cloud."
+- title: "Unreal Tournament 99 Server"
+  category: "Game server lab"
+  featured: true
+  summary: "Engineered a public dedicated server for Unreal Tournament 99, pairing the classic arena shooter with a modern 64-bit Linux stack in a lightweight container."
   tech:
+    - "Proxmox VE"
+    - "LXC"
+    - "Ubuntu"
+    - "LinuxGSM"
+    - "OldUnreal"
+    - "systemd"
     - "Backblaze B2"
-    - "Synology NAS"
-    - "Hyper Backup"
-    - "Client-side encryption"
   details:
-    - "Configured client-side encryption for a full backup to cloud object storage."
-    - "Scheduled nightly incremental backups to keep the offsite copy current."
-    - "Tested restores successfully to confirm the data is recoverable."
+    - "Used OldUnreal installers and LinuxGSM to run a 64-bit build of the game on a current Ubuntu LTS release."
+    - "Created a systemd service to start the server at boot and stop it cleanly, using just 2 CPU cores and 1 GB of memory."
+    - "Backed up server and game data offsite to Backblaze B2 so the server can be recovered after a disaster."
+
+- title: "AWS Encryption in Transit"
+  category: "Cloud security"
+  featured: false
+  summary: "Worked on strengthening encryption for web traffic on AWS, with changes tested in isolation and managed as code."
+  tech:
+    - "AWS"
+    - "Elastic Load Balancing"
+    - "TLS"
+    - "CloudFormation"
+  details:
+    - "Updated load balancer security settings to follow current TLS best practices."
+    - "Tested changes in an isolated environment and verified the application still worked."
+    - "Captured the configuration as infrastructure as code so it stays consistent."
 
 - title: "Network Segmentation & Firewall Architecture"
   category: "Networking lab"
-  featured: true
+  featured: false
   summary: "Designed and built a segmented network with a virtualized firewall, modeled on enterprise networking practices."
   tech:
     - "OPNsense"
@@ -77,20 +80,19 @@
     - "Set up inter-VLAN routing and firewall rules to control traffic between network segments."
     - "Added network-wide DNS filtering to block ads and trackers."
 
-- title: "Local DNS Infrastructure"
-  category: "Networking lab"
+- title: "Encrypted Offsite Backup"
+  category: "Data protection"
   featured: false
-  summary: "Designed and deployed internal DNS to give lab systems reliable name resolution and prepare for a multi-node virtualization cluster."
+  summary: "Built an offsite backup solution that encrypts NAS data before it leaves the local network and stores it in the cloud."
   tech:
-    - "DNS"
-    - "BIND9"
-    - "DHCP"
-    - "Synology"
-    - "Proxmox VE"
+    - "Backblaze B2"
+    - "Synology NAS"
+    - "Hyper Backup"
+    - "Client-side encryption"
   details:
-    - "Compared hosting options and kept DNS independent of the virtualization platform, so it stays available when that platform is down."
-    - "Created a forward zone and DHCP reservations to give infrastructure hosts stable names and addresses."
-    - "Validated name resolution from the virtualization hosts with dig."
+    - "Configured client-side encryption for a full backup to cloud object storage."
+    - "Scheduled nightly incremental backups to keep the offsite copy current."
+    - "Tested restores successfully to confirm the data is recoverable."
 
 - title: "Proxmox Virtualization Platform"
   category: "Virtualization lab"
@@ -107,6 +109,21 @@
     - "Installed and configured Proxmox VE on bare metal, including storage pools and network bridges."
     - "Provided on-demand virtual machines and containers for infrastructure, development and automation work."
 
+- title: "Local DNS Infrastructure"
+  category: "Networking lab"
+  featured: false
+  summary: "Designed and deployed internal DNS to give lab systems reliable name resolution and prepare for a multi-node virtualization cluster."
+  tech:
+    - "DNS"
+    - "BIND9"
+    - "DHCP"
+    - "Synology"
+    - "Proxmox VE"
+  details:
+    - "Compared hosting options and kept DNS independent of the virtualization platform, so it stays available when that platform is down."
+    - "Created a forward zone and DHCP reservations to give infrastructure hosts stable names and addresses."
+    - "Validated name resolution from the virtualization hosts with dig."
+
 - title: "Minecraft Java Server"
   category: "Game server lab"
   featured: false
@@ -122,23 +139,6 @@
     - "Deployed the server in a dedicated LXC container, isolating it from other workloads without the overhead of a full virtual machine."
     - "Tuned the Java runtime for predictable memory usage and provided external access through a playit.gg tunnel."
     - "Protected world and player data with offsite backups to Backblaze B2, adding resiliency against hardware failure or site loss."
-
-- title: "Unreal Tournament 99 Server"
-  category: "Game server lab"
-  featured: false
-  summary: "Engineered a public dedicated server for Unreal Tournament 99, pairing the classic arena shooter with a modern 64-bit Linux stack in a lightweight container."
-  tech:
-    - "Proxmox VE"
-    - "LXC"
-    - "Ubuntu"
-    - "LinuxGSM"
-    - "OldUnreal"
-    - "systemd"
-    - "Backblaze B2"
-  details:
-    - "Used OldUnreal installers and LinuxGSM to run a 64-bit build of the game on a current Ubuntu LTS release."
-    - "Created a systemd service to start the server at boot and stop it cleanly, using just 2 CPU cores and 1 GB of memory."
-    - "Backed up server and game data offsite to Backblaze B2 so the server can be recovered after a disaster."
 
 - title: "Portfolio Website"
   category: "Web & CI/CD"
