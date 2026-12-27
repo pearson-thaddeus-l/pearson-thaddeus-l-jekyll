@@ -1,0 +1,19 @@
+---
+layout: default
+title: "About"
+permalink: /about/
+---
+<div class="wrap page">
+  <h1 class="page-title">About me</h1>
+  <p class="lead">A Linux engineer who lives at the intersection of <strong>systems architecture, data protection, and automation</strong>. I treat infrastructure like a craft: every system I build is designed with intention, built to last, and tuned for performance. From bare-metal to cloud, I'm driven by a relentless curiosity to understand how things work and an obsession with building them better.</p>
+
+  <h2>Technologies &amp; skills</h2>
+  <div class="grid">
+    {% for group in site.data.skills %}
+    <section class="card">
+      <h3 class="card-title">{{ group.name | escape }}</h3>
+      <ul class="tags">{% for item in group.list %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,10 @@
+<article class="card">
+  <div class="meta"><span>{{ include.project.category | escape }}</span></div>
+  <{{ include.heading }} class="card-title">{{ include.project.title | escape }}</{{ include.heading }}>
+  <p>{{ include.project.summary | escape }}</p>
+  <ul class="tags">{% for item in include.project.tech %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+  <details>
+    <summary>What I did</summary>
+    <ul>{% for item in include.project.details %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+  </details>
+</article>

@@ -1,0 +1,12 @@
+---
+layout: default
+title: "Projects"
+permalink: /projects/
+---
+<div class="wrap page">
+  <h1 class="page-title">Projects</h1>
+  <p class="page-intro">Selected work in cloud security, enterprise storage, networking and automation.</p>
+  {% for project in site.data.projects %}
+    {% include project-card.html project=project heading="h2" %}
+  {% endfor %}
+</div>
