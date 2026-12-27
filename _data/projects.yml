@@ -110,18 +110,19 @@
 - title: "Minecraft Java Server"
   category: "Game server lab"
   featured: false
-  summary: "Spawned a self-hosted Minecraft world for up to 10 players on the local network, running in its own Linux container on my Proxmox platform."
+  summary: "Spawned a self-hosted Minecraft world where up to 10 friends could join online, running in its own Linux container on my Proxmox platform."
   tech:
     - "Minecraft Java Edition"
     - "Proxmox VE"
     - "LXC"
     - "Debian"
     - "OpenJDK"
+    - "playit.gg"
     - "GNU Screen"
   details:
-    - "Built the server from a clean Debian container, with memory limits set to leave the host room for other workloads."
+    - "Used playit.gg to give friends outside the local network a way into the world."
     - "Ran the game under a dedicated system account instead of root, keeping creepers and privileges contained."
-    - "Kept the server console running in the background with GNU Screen, and documented the build and day-to-day commands so it can be respawned from scratch."
+    - "Built the server in a Debian container with GNU Screen keeping the console running, and documented every step so it can be respawned from scratch."
 
 - title: "Unreal Tournament 99 Server"
   category: "Game server lab"
