@@ -107,6 +107,39 @@
     - "Installed and configured Proxmox VE on bare metal, including storage pools and network bridges."
     - "Provided on-demand virtual machines and containers for infrastructure, development and automation work."
 
+- title: "Minecraft Java Server"
+  category: "Game server lab"
+  featured: false
+  summary: "Built and hosted a Minecraft Java Edition server on a containerized Linux platform, giving up to 10 friends a shared world they could join online."
+  tech:
+    - "Proxmox VE"
+    - "LXC"
+    - "Debian"
+    - "OpenJDK"
+    - "playit.gg"
+    - "Backblaze B2"
+  details:
+    - "Deployed the server in a dedicated LXC container, isolating it from other workloads without the overhead of a full virtual machine."
+    - "Tuned the Java runtime for predictable memory usage and provided external access through a playit.gg tunnel."
+    - "Protected world and player data with offsite backups to Backblaze B2, adding resiliency against hardware failure or site loss."
+
+- title: "Unreal Tournament 99 Server"
+  category: "Game server lab"
+  featured: false
+  summary: "Engineered a public dedicated server for Unreal Tournament 99, pairing the classic arena shooter with a modern 64-bit Linux stack in a lightweight container."
+  tech:
+    - "Proxmox VE"
+    - "LXC"
+    - "Ubuntu"
+    - "LinuxGSM"
+    - "OldUnreal"
+    - "systemd"
+    - "Backblaze B2"
+  details:
+    - "Used OldUnreal installers and LinuxGSM to run a 64-bit build of the game on a current Ubuntu LTS release."
+    - "Created a systemd service to start the server at boot and stop it cleanly, using just 2 CPU cores and 1 GB of memory."
+    - "Backed up server and game data offsite to Backblaze B2 so the server can be recovered after a disaster."
+
 - title: "Portfolio Website"
   category: "Web & CI/CD"
   featured: false
